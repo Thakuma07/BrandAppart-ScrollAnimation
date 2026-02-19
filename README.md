@@ -4,7 +4,8 @@ A premium, interactive scroll animation experience featuring "sticky" cards that
 
 Built with a focus on modern aesthetics and high-performance animations, this project utilizes **GSAP** for core animations and **Lenis** for smooth, buttery scrolling.
 
-![Project Preview](./assets/card-img-1.jpg) <!-- Optional: Placeholder for a screenshot -->
+<img width="1920" height="1080" alt="Screenshot 2026-02-19 123815" src="https://github.com/user-attachments/assets/1a04b84f-7100-4a6f-9b90-69604ce43b78" />
+ <!-- Optional: Placeholder for a screenshot -->
 
 ## ✨ Features
 
